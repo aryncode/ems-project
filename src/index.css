@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-background text-slate-800 font-sans antialiased;
+}
+
+#tasklist::-webkit-scrollbar {
+  @apply bg-transparent h-2;
+}
+
+#tasklist::-webkit-scrollbar-thumb {
+  @apply bg-slate-200 rounded-full hover:bg-slate-300 transition-colors;
+}
+
+/* Base utility for modern cards */
+.card-modern {
+  @apply bg-surface border border-slate-100 shadow-soft rounded-3xl transition-all duration-300;
+}
+
+.card-modern:hover {
+  @apply shadow-modern border-primary/10;
+}
+
+.card-premium {
+  @apply bg-surface border border-slate-100 shadow-premium rounded-[2rem] transition-all duration-500;
+}
+
+/* Modern input styles */
+.input-modern {
+  @apply w-full px-5 py-3 bg-slate-50/50 border border-slate-200 rounded-2xl focus:ring-4 focus:ring-primary/10 focus:border-primary/50 outline-none transition-all placeholder:text-slate-400;
+}
+
+/* Modern button styles */
+.btn-primary {
+  @apply px-8 py-3 bg-gradient-to-br from-primary to-indigo-600 text-white font-bold rounded-2xl hover:shadow-lg hover:shadow-primary/20 active:scale-95 transition-all;
+}
+
+.btn-secondary {
+  @apply px-8 py-3 bg-surface border border-slate-200 text-slate-600 font-bold rounded-2xl hover:bg-slate-50 active:scale-95 transition-all;
+}
+
+.badge {
+  @apply px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider;
+}
+
+/* Glassmorphism utilities */
+.glass {
+  @apply bg-white/85 backdrop-blur-xl border border-white/40;
+}
